@@ -1,0 +1,36 @@
+# Source Control
+.git
+.github
+.gitlab-ci.yml
+
+# LaraKube Infrastructure
+.infrastructure
+!.infrastructure/**/local-ca.pem
+!.infrastructure/conf/
+.infrastructure/k8s/overlays/local/
+.larakube.json
+
+# Docker & Container Files
+Dockerfile*
+docker-*.yml
+.dockerignore
+
+# Secrets & Environment
+.env*
+
+# Next.js build output — rebuilt inside the image; never ship the host's copy.
+.next
+
+# Dependencies and build output: the image runs `npm ci` and the build itself.
+# A host node_modules copied over them carries the wrong platform's binaries.
+node_modules
+dist
+build
+.astro
+.docusaurus
+
+# Vite HMR marker. If this ships in an image, the app loads its assets from the
+# local Vite dev server instead of the built files.
+public/hot
+# The Go starter's rebuild-on-save output.
+storage/framework/air*
