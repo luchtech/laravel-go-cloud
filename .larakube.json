@@ -61,6 +61,19 @@
             "ciPlatform": null,
             "teaLogin": null,
             "release": null
+        },
+        "publish": {
+            "excludeFeatures": [],
+            "registry": {
+                "provider": "ghcr",
+                "image": "luchtech/laravel-go-cloud",
+                "host": null
+            },
+            "resources": [],
+            "replicas": [],
+            "release": {
+                "branch": "main"
+            }
         }
     },
     "githubActions": true,
